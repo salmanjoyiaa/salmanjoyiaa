@@ -1,115 +1,83 @@
 <div align="center">
 
-<img src="./assets/portrait.webp" alt="Salman Joyia" width="148" />
+<img src="./assets/portrait.webp" alt="Salman Joyia" width="140" />
 
-# Salman Joyia
+# Muhammad Salman Iqbal
 
-### Full-Stack AI Engineer · Python Developer · Generative AI & Intelligent Automation
+### Salman Joyia · Full-Stack AI Engineer
 
-Building intelligent systems across **web**, **mobile**, and **desktop** — from RAG and agents to FastAPI backends and polished product UIs.
+**Full-Stack AI Engineer | Web, Mobile & Desktop Applications | Python, FastAPI, Next.js, Electron | AI Agents, RAG & Workflow Automation**
+
+I build intelligent software across web, mobile, and desktop — from Python/FastAPI services and modern Next.js interfaces to RAG assistants, AI agents, Electron applications, and workflow automation.
 
 <br />
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-aiwithsalman.vercel.app-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://aiwithsalman.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-salmanjoyiaa-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/salmanjoyiaa)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-salmanjoyiaa-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/salmanjoyiaa)
 [![Email](https://img.shields.io/badge/Email-salmanjoyiaa@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:salmanjoyiaa@gmail.com)
-[![Microsoft AI-900](https://img.shields.io/badge/Microsoft-AI--900-5C2D91?style=for-the-badge&logo=microsoft&logoColor=white)](https://aiwithsalman.vercel.app)
 
 </div>
 
 ---
 
-## About
+## What I build
 
-Engineering across the **model**, the **API**, and the **interface**.
-
-I ship full-stack AI products: retrieval-augmented assistants, agent workflows, typed FastAPI services, and the Next.js interfaces people use to operate them. Comfortable delivering **web apps**, **mobile apps**, and **desktop applications**.
-
-- **Automation** — n8n, Make.com, agent pipelines, OpenCrawl, and custom scripted flows
-- **AI-assisted development** — Claude, Cursor, Codex, GitHub Copilot, Mythoes, Muse, OpenCrawl, Vercel
-- **Production habits** — typed APIs, automated tests, deterministic graders, human review gates
-
----
-
-## Featured work
-
-| Project | What it is | Links |
-|:--------|:-----------|:------|
-| **The Urban Real Estate** | Saudi marketplace — listings, visit scheduling, WhatsApp, agent/admin dashboards | [Live](https://www.theurbanrealestate.com/) · [Code](https://github.com/salmanjoyiaa/TheUrbanRealEstateSaudi) |
-| **Pryme Teams** | Marketing site + admin CRM with validated lead intake and AI-assisted tools | [Live](https://prymeteams.com/) · [Code](https://github.com/salmanjoyiaa/prymeteams) |
-| **Agent Evals Benchmark Lab** | Agent benchmark framework with deterministic graders and results dashboard | [Code](https://github.com/salmanjoyiaa/AgentEvals-Benchmarklab) |
-| **Support Atlas** | RAG workspace — upload docs, ask questions, answers with source chunks | [Code](https://github.com/salmanjoyiaa/Support-Atlas) |
-| **AI Support Ops Platform** | Human-in-the-loop triage, knowledge retrieval, draft replies, escalation | [Code](https://github.com/salmanjoyiaa/AI-Operational-Support-with-Dashboard) |
-| **ConstructIQ AgentOps** | Construction AI ops — field notes to structured reports with approval | [Code](https://github.com/salmanjoyiaa/ConstructIQ-AgentOps) |
-
-<p align="center">
-  <a href="https://aiwithsalman.vercel.app"><strong>See the full portfolio →</strong></a>
-</p>
+| Surface | Focus |
+| --- | --- |
+| **Web** | Full-stack Next.js products, role-based dashboards, typed FastAPI / Supabase backends |
+| **Mobile** | Mobile-first web experiences and Expo companions where a dedicated mobile client exists |
+| **Desktop (Electron)** | Electron packaging for operational software that needs to run outside the browser |
+| **Applied AI & Automation** | RAG assistants, agent workflows, evaluation harnesses, and workflow automations across APIs, databases, notifications, and AI services |
 
 ---
 
-## Tech stack
+## Engineering stack
+
+**AI Engineering** — Python, RAG, LLM applications, AI agents, LangChain, LangGraph, LlamaIndex, FAISS, ChromaDB, OpenAI / Groq / Gemini APIs, structured outputs, evaluation
+
+**Backend & Data** — FastAPI, async APIs, Pydantic, REST, PostgreSQL, Supabase Auth / RLS / Storage, MongoDB, webhooks, API integrations
+
+**Web & Mobile** — Next.js, React, TypeScript, JavaScript, Tailwind CSS, mobile-first design, role-based dashboards, Expo, React Native
+
+**Desktop & Delivery** — Electron, Git / GitHub, Docker, Playwright, Pytest, CI/CD, Vercel
+
+**Automation** — n8n, Make.com, business-process automation, notifications, task orchestration
+
+---
+
+## Featured projects
+
+| Project | Platforms | Links |
+| --- | --- | --- |
+| **Support Atlas** | Web · AI-powered | [Code](https://github.com/salmanjoyiaa/Support-Atlas) |
+| **Agent Evals Benchmark Lab** | Web · AI-powered | [Code](https://github.com/salmanjoyiaa/AgentEvals-Benchmarklab) |
+| **The Urban Real Estate** | Web · Mobile-first web · Expo admin companion | [Live](https://www.theurbanrealestate.com/) · [Web](https://github.com/salmanjoyiaa/TheUrbanRealEstateSaudi) · [Mobile](https://github.com/salmanjoyiaa/urbansaudiapp) |
+| **Phoenix OS** | Web · Expo companion (MVP) | [Live](https://vetflow-psi.vercel.app/) · [Code](https://github.com/salmanjoyiaa/vetflow) |
+| **Sheriff Security** | Web · Desktop/Electron (separate local packaging) · AI-powered | [Live](https://sheriffsecuritywithai.vercel.app/) · [Web code](https://github.com/salmanjoyiaa/sheriffsecuritywithai) |
+| **Pryme Teams** | Web · AI-assisted admin | [Live](https://prymeteams.com/) · [Code](https://github.com/salmanjoyiaa/prymeteams) |
+
+More detail, demos, and secondary work: [aiwithsalman.vercel.app](https://aiwithsalman.vercel.app)
+
+---
+
+## AI-assisted engineering workflow
+
+I use **GitHub Copilot**, **Cursor**, **Claude**, **OpenAI Codex**, **Google Antigravity**, **Muse Code**, and **OpenCraw** as assistants for exploration, implementation, debugging, and review. Architecture, verification, and production decisions stay developer-led — tools speed delivery; they do not replace engineering judgment.
+
+---
+
+## Open to remote opportunities
+
+Available for Full-Stack Engineer, AI Engineer, Python / FastAPI Developer, Generative AI Engineer, and Software Engineer roles — especially end-to-end product work that combines web/mobile/desktop delivery with practical AI and automation.
+
+- Portfolio: [aiwithsalman.vercel.app](https://aiwithsalman.vercel.app)
+- LinkedIn: [linkedin.com/in/salmanjoyiaa](https://www.linkedin.com/in/salmanjoyiaa)
+- GitHub: [github.com/salmanjoyiaa](https://github.com/salmanjoyiaa)
+- Email: [salmanjoyiaa@gmail.com](mailto:salmanjoyiaa@gmail.com)
 
 <div align="center">
 
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,react,nextjs,ts,js,tailwind,supabase,postgres,mongodb,docker,pytorch,git,githubactions,vercel" alt="Tech stack" />
-</a>
-
-</div>
-
-<br />
-
-**AI & automation**
-
-![RAG](https://img.shields.io/badge/RAG-111111?style=flat-square)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)
-![LlamaIndex](https://img.shields.io/badge/LlamaIndex-111111?style=flat-square)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6B35?style=flat-square)
-![FAISS](https://img.shields.io/badge/FAISS-111111?style=flat-square)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
-![Make.com](https://img.shields.io/badge/Make.com-6D00CC?style=flat-square)
-![OpenCrawl](https://img.shields.io/badge/OpenCrawl-111111?style=flat-square)
-
-**AI assistants**
-
-![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square)
-![Cursor](https://img.shields.io/badge/Cursor-111111?style=flat-square)
-![Codex](https://img.shields.io/badge/Codex-111111?style=flat-square)
-![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white)
-![Mythoes](https://img.shields.io/badge/Mythoes-111111?style=flat-square)
-![Muse](https://img.shields.io/badge/Muse-111111?style=flat-square)
-
-**Platforms**
-
-![Web](https://img.shields.io/badge/Web-111111?style=flat-square)
-![Mobile](https://img.shields.io/badge/Mobile-111111?style=flat-square)
-![Desktop](https://img.shields.io/badge/Desktop-111111?style=flat-square)
-
----
-
-## GitHub stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.anuraghazra1.vercel.app/api?username=salmanjoyiaa&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=salmanjoyiaa&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
-
-<br />
-
-<img src="https://streak-stats.demolab.com?user=salmanjoyiaa&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-</div>
-
----
-
-## Connect
-
-<div align="center">
-
-[Portfolio](https://aiwithsalman.vercel.app) · [LinkedIn](https://linkedin.com/in/salmanjoyiaa) · [GitHub](https://github.com/salmanjoyiaa) · [Email](mailto:salmanjoyiaa@gmail.com)
-
-Available for generative AI applications, FastAPI backends, workflow automation, and full-stack product work.
+<img height="160" src="https://github-readme-stats.anuraghazra1.vercel.app/api?username=salmanjoyiaa&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
+<img height="160" src="https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=salmanjoyiaa&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
 
 </div>
