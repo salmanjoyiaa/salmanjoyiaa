@@ -14,6 +14,16 @@ I build intelligent software across web, mobile, and desktop — from Python/Fas
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-salmanjoyiaa-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/salmanjoyiaa)
 [![Email](https://img.shields.io/badge/Email-salmanjoyiaa@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:salmanjoyiaa@gmail.com)
 
+<br />
+
+<img src="./assets/tech-marquee.svg" alt="Animated tech stack logos" width="900" />
+
+<br />
+
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=python,fastapi,react,nextjs,ts,js,tailwind,supabase,postgres,mongodb,docker,electron,pytorch,git,githubactions,vercel&perline=8" alt="Skill icons" />
+</a>
+
 </div>
 
 ---
@@ -64,6 +74,39 @@ I use **GitHub Copilot**, **Cursor**, **Claude**, **OpenAI Codex**, **Google Ant
 
 ---
 
+## GitHub stats
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.anuraghazra1.vercel.app/api?username=salmanjoyiaa&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=salmanjoyiaa&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+
+<br />
+
+<img src="https://streak-stats.demolab.com?user=salmanjoyiaa&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+<br />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=salmanjoyiaa&theme=tokyonight" alt="Profile details" />
+
+<br />
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=salmanjoyiaa&theme=tokyonight" alt="Summary stats" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=salmanjoyiaa&theme=tokyonight" alt="Repos per language" />
+
+<br />
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=salmanjoyiaa&theme=tokyonight" alt="Most commit language" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=salmanjoyiaa&theme=tokyonight&utcOffset=5" alt="Productive time" />
+
+<br />
+
+<img src="https://github-contribution-stats.vercel.app/api?username=salmanjoyiaa" alt="Contribution stats" />
+
+</div>
+
+---
+
 ## Open to remote opportunities
 
 Available for Full-Stack Engineer, AI Engineer, Python / FastAPI Developer, Generative AI Engineer, and Software Engineer roles — especially end-to-end product work that combines web/mobile/desktop delivery with practical AI and automation.
@@ -72,10 +115,3 @@ Available for Full-Stack Engineer, AI Engineer, Python / FastAPI Developer, Gene
 - LinkedIn: [linkedin.com/in/salmanjoyiaa](https://www.linkedin.com/in/salmanjoyiaa)
 - GitHub: [github.com/salmanjoyiaa](https://github.com/salmanjoyiaa)
 - Email: [salmanjoyiaa@gmail.com](mailto:salmanjoyiaa@gmail.com)
-
-<div align="center">
-
-<img height="160" src="https://github-readme-stats.anuraghazra1.vercel.app/api?username=salmanjoyiaa&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-<img height="160" src="https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=salmanjoyiaa&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
-
-</div>
