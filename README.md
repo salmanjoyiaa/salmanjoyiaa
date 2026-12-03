@@ -1,12 +1,10 @@
 <div align="center">
 
-<img src="./assets/portrait.webp" alt="Salman Joyia" width="140" />
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=600&size=42&duration=2800&pause=900&color=FF7A1A&center=true&vCenter=true&width=720&height=70&lines=Salman+Joyia;Muhammad+Salman+Iqbal)](https://aiwithsalman.vercel.app)
 
-# Muhammad Salman Iqbal
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&pause=1000&color=C9D1D9&center=true&vCenter=true&multiline=true&width=720&height=55&lines=Full-Stack+AI+Engineer;Web+%C2%B7+Mobile+%C2%B7+Desktop+%C2%B7+AI+Agents+%26+Automation)](https://aiwithsalman.vercel.app)
 
-### Salman Joyia · Full-Stack AI Engineer
-
-**Full-Stack AI Engineer | Web, Mobile & Desktop Applications | Python, FastAPI, Next.js, Electron | AI Agents, RAG & Workflow Automation**
+**Python · FastAPI · Next.js · Electron · RAG · Agents · Workflow Automation**
 
 I build intelligent software across web, mobile, and desktop — from Python/FastAPI services and modern Next.js interfaces to RAG assistants, AI agents, Electron applications, and workflow automation.
 
